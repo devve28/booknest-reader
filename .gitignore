@@ -47,4 +47,8 @@ id_rsa
 # Docker
 docker-data/
 
+# SSL certificates and private keys
+docker/nginx/certs/*.pem
+docker/nginx/certs/*.key
+
 # Generated Prisma files (если они генерируются в проекте)
