@@ -1,0 +1,18 @@
+/**
+ * Форматирует размер файла в читаемый вид (КБ, МБ).
+ */
+export function formatFileSize(bytes: number): string {
+  if (bytes < 1024) return `${bytes} Б`;
+  const kb = bytes / 1024;
+  if (kb < 1024) return `${kb.toFixed(1)} КБ`;
+  const mb = kb / 1024;
+  return `${mb.toFixed(1)} МБ`;
+}
+
+/**
+ * Форматирует процент прогресса чтения.
+ */
+export function formatProgress(percentage: number): string {
+  const clamped = Math.max(0, Math.min(100, Math.round(percentage)));
+  return `${clamped}%`;
+}
